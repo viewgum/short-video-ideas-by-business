@@ -1,0 +1,7 @@
+# short-video-ideas-by-business
+
+> 486 short video ideas for 81 kinds of small business (home trades, money and insurance, legal, real estate, health, food and drink, shops, auto, beauty, learning and care, events, business services, pets), one line each, the topic of one vertical short for TikTok, Instagram Reels, YouTube Shorts or Facebook Reels. CSV and JSON, CC BY 4.0, by ViewGum. Read from https://viewgum.com/for on 2026-12-04; every idea appears word for word on its kind's page.
+
+- [data/ideas.csv](https://raw.githubusercontent.com/viewgum/short-video-ideas-by-business/main/data/ideas.csv): one row per idea (kind, business, group, idea, format, page)
+- [data/kinds.json](https://raw.githubusercontent.com/viewgum/short-video-ideas-by-business/main/data/kinds.json): one entry per kind with its ideas, page and guide
+- [ideas/](https://github.com/viewgum/short-video-ideas-by-business/tree/main/ideas): the same ideas to read, one file per group

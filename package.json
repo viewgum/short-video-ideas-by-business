@@ -1,0 +1,14 @@
+{
+  "name": "short-video-ideas-by-business",
+  "private": true,
+  "type": "module",
+  "description": "486 short video ideas for 81 kinds of small business, as CSV and JSON.",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "test": "node test.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

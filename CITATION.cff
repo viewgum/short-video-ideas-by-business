@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these ideas, please credit ViewGum with a link to this repository."
+title: "Short video ideas by business"
+type: dataset
+authors:
+  - name: "ViewGum"
+    website: "https://viewgum.com"
+repository-code: "https://github.com/viewgum/short-video-ideas-by-business"
+url: "https://viewgum.com/for"
+license: CC-BY-4.0
+date-released: "2026-12-04"
+keywords:
+  - short-form video
+  - video ideas
+  - small business
+  - TikTok
+  - Instagram Reels
+  - YouTube Shorts
