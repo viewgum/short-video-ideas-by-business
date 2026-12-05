@@ -59,24 +59,6 @@
   ],
   "kinds": [
     {
-      "kind": "carpet-cleaning",
-      "business": "a carpet cleaning company",
-      "who": "carpet cleaners",
-      "group": "home",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a carpet cleaner pulls dirt from deep in the pile",
-        "How a spot can come back after it is cleaned",
-        "Why traffic lanes darken first",
-        "Why a carpet is vacuumed before it is cleaned",
-        "How long a carpet takes to dry",
-        "Why rubbing a stain spreads it"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/carpet-cleaning",
-      "guide": null
-    },
-    {
       "kind": "concrete",
       "business": "a concrete contractor",
       "who": "concrete contractors",
@@ -93,24 +75,6 @@
       "adRules": 1,
       "page": "https://viewgum.com/for/concrete",
       "guide": "https://viewgum.com/guides/concrete-contractor-video-ideas"
-    },
-    {
-      "kind": "decks",
-      "business": "a deck builder",
-      "who": "deck builders",
-      "group": "home",
-      "format": "3D Build",
-      "ideas": [
-        "How a deck is built, from footing to railing",
-        "Why a deck ledger board needs flashing",
-        "How deck footings hold up the posts",
-        "How deck boards are spaced so water drains",
-        "Why deck railing posts need more than nails",
-        "What joist hangers do"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/decks",
-      "guide": "https://viewgum.com/guides/deck-builder-video-ideas"
     },
     {
       "kind": "electricians",
@@ -149,24 +113,6 @@
       "guide": "https://viewgum.com/guides/construction-3d-videos-without-a-crew"
     },
     {
-      "kind": "handyman",
-      "business": "a handyman service",
-      "who": "handymen",
-      "group": "home",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a handyman patches a hole in drywall",
-        "Why caulk around a tub needs replacing",
-        "How a door that sticks is fixed",
-        "Why a running toilet wastes water",
-        "How shelves are anchored to a wall",
-        "How weatherstripping stops a draft"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/handyman",
-      "guide": null
-    },
-    {
       "kind": "home-builders",
       "business": "a home builder",
       "who": "home builders",
@@ -183,24 +129,6 @@
       "adRules": 1,
       "page": "https://viewgum.com/for/home-builders",
       "guide": "https://viewgum.com/guides/home-builder-video-ideas"
-    },
-    {
-      "kind": "house-cleaning",
-      "business": "a house cleaning service",
-      "who": "house cleaners",
-      "group": "home",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a deep clean differs from a regular clean",
-        "Why cleaners dust before they vacuum",
-        "Why grout darkens over time",
-        "How hard water leaves spots on glass",
-        "What a move-out clean covers",
-        "Why a microfiber cloth picks up more dust"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/house-cleaning",
-      "guide": null
     },
     {
       "kind": "hvac",
@@ -221,24 +149,6 @@
       "guide": "https://viewgum.com/guides/hvac-video-ideas"
     },
     {
-      "kind": "junk-removal",
-      "business": "a junk removal company",
-      "who": "junk removal companies",
-      "group": "home",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a junk removal crew sorts a load",
-        "Why some items cannot go in the trash",
-        "Where old mattresses go after pickup",
-        "How a garage cleanout is planned",
-        "Why electronics are recycled separately",
-        "How a hoarding cleanout is done with care"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/junk-removal",
-      "guide": null
-    },
-    {
       "kind": "landscapers",
       "business": "a landscaping company",
       "who": "landscapers",
@@ -255,24 +165,6 @@
       "adRules": 0,
       "page": "https://viewgum.com/for/landscapers",
       "guide": "https://viewgum.com/guides/landscaping-video-ideas-by-season"
-    },
-    {
-      "kind": "movers",
-      "business": "a moving company",
-      "who": "moving companies",
-      "group": "home",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a moving truck is loaded heaviest first",
-        "How movers pack a kitchen so dishes arrive whole",
-        "Why furniture is wrapped before it goes on the truck",
-        "What a binding estimate means for a move between states",
-        "Why movers ask for an inventory before moving day",
-        "How labeled boxes make unpacking faster"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/movers",
-      "guide": null
     },
     {
       "kind": "painters",
@@ -293,24 +185,6 @@
       "guide": "https://viewgum.com/guides/painting-company-video-ideas"
     },
     {
-      "kind": "pest-control",
-      "business": "a pest control company",
-      "who": "pest control companies",
-      "group": "home",
-      "format": "3D Explainer",
-      "ideas": [
-        "How termites damage a house from the inside",
-        "Why ants come indoors in spring",
-        "How a pest inspection works",
-        "Why gaps around pipes let mice in",
-        "How bed bugs spread between rooms",
-        "Why standing water draws mosquitoes"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/pest-control",
-      "guide": null
-    },
-    {
       "kind": "plumbers",
       "business": "a plumbing company",
       "who": "plumbers",
@@ -327,42 +201,6 @@
       "adRules": 0,
       "page": "https://viewgum.com/for/plumbers",
       "guide": "https://viewgum.com/guides/plumber-video-ideas"
-    },
-    {
-      "kind": "pool-service",
-      "business": "a pool service company",
-      "who": "pool service companies",
-      "group": "home",
-      "format": "3D Explainer",
-      "ideas": [
-        "What chlorine does in a pool",
-        "Why pool water needs its pH checked",
-        "Why a pool turns green",
-        "How a pool filter cleans water",
-        "What shocking a pool means",
-        "Why a pool drain needs a safety cover"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/pool-service",
-      "guide": null
-    },
-    {
-      "kind": "pressure-washing",
-      "business": "a pressure washing company",
-      "who": "pressure washing companies",
-      "group": "home",
-      "format": "3D Explainer",
-      "ideas": [
-        "Why soft washing is used on roofs",
-        "What makes concrete turn green",
-        "Why high pressure can damage wood",
-        "How a surface cleaner leaves no stripes",
-        "Why gutters get black streaks",
-        "How a deck is washed before staining"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/pressure-washing",
-      "guide": null
     },
     {
       "kind": "remodelers",
@@ -401,42 +239,6 @@
       "guide": "https://viewgum.com/guides/roofing-videos-without-filming-on-the-roof"
     },
     {
-      "kind": "solar",
-      "business": "a solar company",
-      "who": "solar installers",
-      "group": "home",
-      "format": "3D Build",
-      "ideas": [
-        "How solar panels are mounted on a roof",
-        "What a solar inverter does",
-        "How a net meter counts energy both ways",
-        "What a battery does in a solar system",
-        "Why shade on one panel matters",
-        "How roof mounts are sealed against leaks"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/solar",
-      "guide": "https://viewgum.com/guides/solar-company-video-ideas"
-    },
-    {
-      "kind": "tree-service",
-      "business": "a tree service",
-      "who": "tree services",
-      "group": "home",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a tree is taken down in sections",
-        "Why many trees are pruned in late winter",
-        "What a stump grinder does",
-        "Why topping a tree harms it",
-        "How an arborist checks a tree for decay",
-        "Why dead branches fall in storms"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/tree-service",
-      "guide": null
-    },
-    {
       "kind": "accountants",
       "business": "an accounting firm",
       "who": "accounting firms",
@@ -455,42 +257,6 @@
       "guide": "https://viewgum.com/guides/accounting-firm-video-ideas"
     },
     {
-      "kind": "bookkeepers",
-      "business": "a bookkeeping business",
-      "who": "bookkeepers",
-      "group": "money",
-      "format": "Explainer",
-      "ideas": [
-        "What bank reconciliation checks each month",
-        "How an invoice differs from a receipt",
-        "Accounts payable or receivable: which is which?",
-        "How double-entry bookkeeping stays balanced",
-        "What an accounts receivable aging report shows",
-        "How inventory costs become cost of goods sold"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/bookkeepers",
-      "guide": null
-    },
-    {
-      "kind": "financial-planners",
-      "business": "a financial planning firm",
-      "who": "financial planners",
-      "group": "money",
-      "format": "Explainer",
-      "ideas": [
-        "What an emergency fund is for",
-        "Roth or traditional: what is the difference?",
-        "How compound growth works",
-        "Why small fees add up over decades",
-        "How an employer retirement match works",
-        "What a beneficiary form does"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/financial-planners",
-      "guide": "https://viewgum.com/guides/financial-advisor-video-ideas"
-    },
-    {
       "kind": "insurance-agents",
       "business": "an insurance agency",
       "who": "insurance agents",
@@ -507,42 +273,6 @@
       "adRules": 0,
       "page": "https://viewgum.com/for/insurance-agents",
       "guide": "https://viewgum.com/guides/insurance-agent-videos-without-being-on-camera"
-    },
-    {
-      "kind": "mortgage-brokers",
-      "business": "a mortgage broker",
-      "who": "mortgage brokers",
-      "group": "money",
-      "format": "Explainer",
-      "ideas": [
-        "What is inside a monthly mortgage payment",
-        "Pre-qualified or pre-approved?",
-        "What mortgage points are",
-        "What private mortgage insurance is",
-        "Fixed or adjustable: how the two loans differ",
-        "What happens at a closing"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/mortgage-brokers",
-      "guide": "https://viewgum.com/guides/mortgage-broker-video-ideas"
-    },
-    {
-      "kind": "tax-preparers",
-      "business": "a tax preparation office",
-      "who": "tax preparers",
-      "group": "money",
-      "format": "Stickman",
-      "ideas": [
-        "What to do when a letter from the tax office arrives",
-        "How a filing extension works, and what it does not extend",
-        "What happens if you file late",
-        "Why some refunds take longer to arrive",
-        "What the earned income credit is",
-        "Why a big refund is not a bonus"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/tax-preparers",
-      "guide": "https://viewgum.com/guides/tax-preparer-video-ideas"
     },
     {
       "kind": "law-firms",
@@ -599,24 +329,6 @@
       "guide": "https://viewgum.com/guides/real-estate-videos-without-filming"
     },
     {
-      "kind": "chiropractors",
-      "business": "a chiropractic office",
-      "who": "chiropractors",
-      "group": "health",
-      "format": "3D Explainer",
-      "ideas": [
-        "What a spinal disc does",
-        "What the sciatic nerve is",
-        "Why a slipped disc is not really slipped",
-        "What happens at a first chiropractic visit",
-        "How the way you lift changes the load on your back",
-        "How a desk setup changes your neck"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/chiropractors",
-      "guide": "https://viewgum.com/guides/chiropractic-video-ideas"
-    },
-    {
       "kind": "dentists",
       "business": "a dental office",
       "who": "dental offices",
@@ -633,78 +345,6 @@
       "adRules": 0,
       "page": "https://viewgum.com/for/dentists",
       "guide": "https://viewgum.com/guides/dental-videos-without-filming-patients"
-    },
-    {
-      "kind": "gyms",
-      "business": "a gym",
-      "who": "gyms",
-      "group": "health",
-      "format": "Explainer",
-      "ideas": [
-        "What a muscle does when you lift",
-        "How cardio trains your heart",
-        "Why a warm-up matters",
-        "Why rest days help build strength",
-        "Which muscles a squat uses",
-        "Why muscles get sore after a new workout"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/gyms",
-      "guide": "https://viewgum.com/guides/gym-video-ideas"
-    },
-    {
-      "kind": "med-spas",
-      "business": "a med spa",
-      "who": "med spas",
-      "group": "health",
-      "format": "3D Explainer",
-      "ideas": [
-        "What happens at a med spa consultation",
-        "How a chemical peel works on the skin",
-        "How laser hair removal targets the hair follicle",
-        "Why sunscreen matters after a laser treatment",
-        "Why a med spa asks about your medications",
-        "Why treatments are spaced weeks apart"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/med-spas",
-      "guide": null
-    },
-    {
-      "kind": "optometrists",
-      "business": "an eye care practice",
-      "who": "optometrists",
-      "group": "health",
-      "format": "Explainer",
-      "ideas": [
-        "What the numbers on a glasses prescription mean",
-        "Nearsighted or farsighted: what is the difference?",
-        "What astigmatism means for the shape of an eye",
-        "How progressive lenses blend three viewing zones",
-        "What an anti-reflective coating does on lenses",
-        "What pupillary distance measures when fitting frames"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/optometrists",
-      "guide": null
-    },
-    {
-      "kind": "personal-trainers",
-      "business": "a personal trainer",
-      "who": "personal trainers",
-      "group": "health",
-      "format": "Stickman",
-      "ideas": [
-        "Why progressive overload builds strength",
-        "How a trainer plans a first session",
-        "How a trainer checks your squat form",
-        "Why rest between sets matters",
-        "What a deload week is",
-        "Why form comes before heavier weight"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/personal-trainers",
-      "guide": null
     },
     {
       "kind": "physical-therapists",
@@ -725,78 +365,6 @@
       "guide": "https://viewgum.com/guides/physical-therapy-video-ideas"
     },
     {
-      "kind": "yoga-studios",
-      "business": "a yoga studio",
-      "who": "yoga studios",
-      "group": "health",
-      "format": "Stickman",
-      "ideas": [
-        "Vinyasa or hatha: how the two yoga styles differ",
-        "What a sun salutation links together, step by step",
-        "What a yoga block does in a standing pose",
-        "How a yoga strap extends your reach in a pose",
-        "How gaze point helps you steady a balancing pose",
-        "Why yoga is practiced barefoot on a mat"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/yoga-studios",
-      "guide": null
-    },
-    {
-      "kind": "bakeries",
-      "business": "a bakery",
-      "who": "bakeries",
-      "group": "food",
-      "format": "3D Build",
-      "ideas": [
-        "How a croissant gets its layers",
-        "Why sourdough takes so long",
-        "Why bagels are boiled before baking",
-        "Why bakers weigh flour instead of using cups",
-        "What makes a pie crust flaky",
-        "How a baguette gets its crust"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/bakeries",
-      "guide": "https://viewgum.com/guides/bakery-video-ideas"
-    },
-    {
-      "kind": "bars",
-      "business": "a bar",
-      "who": "bars",
-      "group": "food",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a bartender builds a drink in the glass",
-        "Why some drinks are shaken and others stirred",
-        "How a draft line pours beer from the keg",
-        "How bars make clear ice",
-        "Why the glass is tilted while beer is poured",
-        "Why bartenders measure with a jigger"
-      ],
-      "adRules": 2,
-      "page": "https://viewgum.com/for/bars",
-      "guide": null
-    },
-    {
-      "kind": "breweries",
-      "business": "a brewery",
-      "who": "breweries",
-      "group": "food",
-      "format": "3D Explainer",
-      "ideas": [
-        "How malted barley becomes beer",
-        "Why hops make beer bitter",
-        "Why lagers ferment colder than ales",
-        "How a canning line seals a can of beer",
-        "Why some beers are hazy and others clear",
-        "Why brewers dry hop a beer"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/breweries",
-      "guide": null
-    },
-    {
       "kind": "cafes",
       "business": "a cafe",
       "who": "cafes",
@@ -813,24 +381,6 @@
       "adRules": 0,
       "page": "https://viewgum.com/for/cafes",
       "guide": "https://viewgum.com/guides/coffee-shop-video-ideas"
-    },
-    {
-      "kind": "caterers",
-      "business": "a catering company",
-      "who": "caterers",
-      "group": "food",
-      "format": "Explainer",
-      "ideas": [
-        "How a caterer plans food for a large event",
-        "Buffet or plated dinner: how the service differs",
-        "How catered food stays hot on the way to an event",
-        "What a catering tasting is for",
-        "How a caterer handles guests with food allergies",
-        "How passed appetizers are timed at a reception"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/caterers",
-      "guide": null
     },
     {
       "kind": "convenience-stores",
@@ -851,60 +401,6 @@
       "guide": "https://viewgum.com/guides/convenience-store-videos-without-filming-customers"
     },
     {
-      "kind": "food-trucks",
-      "business": "a food truck",
-      "who": "food trucks",
-      "group": "food",
-      "format": "Flat world",
-      "ideas": [
-        "How a food truck kitchen fits in a small space",
-        "What a commissary kitchen is",
-        "Why food trucks keep their menus small",
-        "Why food trucks post where they will park",
-        "How a food truck gets ready for a festival",
-        "Why honest reviews matter to a small food business"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/food-trucks",
-      "guide": null
-    },
-    {
-      "kind": "liquor-stores",
-      "business": "a liquor store",
-      "who": "liquor stores",
-      "group": "food",
-      "format": "3D Explainer",
-      "ideas": [
-        "What makes a whiskey a bourbon",
-        "How a wine label shows where a wine is from",
-        "What the words on a whiskey label mean",
-        "Why light spoils beer in clear bottles",
-        "What the vintage year on a bottle means",
-        "Why a store checks ID at the register"
-      ],
-      "adRules": 2,
-      "page": "https://viewgum.com/for/liquor-stores",
-      "guide": null
-    },
-    {
-      "kind": "pizzerias",
-      "business": "a pizzeria",
-      "who": "pizzerias",
-      "group": "food",
-      "format": "3D Explainer",
-      "ideas": [
-        "How pizza dough is stretched by hand",
-        "Why pizza dough rests before it is baked",
-        "Why a pizza oven runs so hot",
-        "New York or Neapolitan: how the crusts differ",
-        "Why fresh mozzarella melts differently",
-        "How a pizzeria keeps a delivery pizza hot"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/pizzerias",
-      "guide": null
-    },
-    {
       "kind": "restaurants",
       "business": "a restaurant",
       "who": "restaurants",
@@ -921,150 +417,6 @@
       "adRules": 0,
       "page": "https://viewgum.com/for/restaurants",
       "guide": "https://viewgum.com/guides/restaurant-videos-without-filming"
-    },
-    {
-      "kind": "wineries",
-      "business": "a winery",
-      "who": "wineries",
-      "group": "food",
-      "format": "3D Explainer",
-      "ideas": [
-        "How grapes become wine",
-        "Why red wine gets its color from the skins",
-        "What an oak barrel does to wine",
-        "How sparkling wine gets its bubbles",
-        "Why vineyards prune their vines in winter",
-        "Why corked bottles are stored on their side"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/wineries",
-      "guide": null
-    },
-    {
-      "kind": "bookstores",
-      "business": "a bookstore",
-      "who": "bookstores",
-      "group": "shops",
-      "format": "3D Explainer",
-      "ideas": [
-        "Hardcover, trade or mass-market: how editions differ",
-        "Why old paperback pages turn yellow over time",
-        "What an ISBN tells a bookstore about a book",
-        "What the number line on a copyright page means",
-        "What deckle edges are and why some books have them",
-        "What a dust jacket does beyond showing the cover"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/bookstores",
-      "guide": null
-    },
-    {
-      "kind": "boutiques",
-      "business": "a boutique",
-      "who": "boutiques",
-      "group": "shops",
-      "format": "3D Explainer",
-      "ideas": [
-        "How to read a clothing care label",
-        "Why natural fibers wrinkle more than synthetics",
-        "How to find your size across different brands",
-        "How to build a capsule wardrobe",
-        "Why a garment shrinks in the dryer",
-        "How denim gets its faded look"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/boutiques",
-      "guide": null
-    },
-    {
-      "kind": "florists",
-      "business": "a flower shop",
-      "who": "florists",
-      "group": "shops",
-      "format": "3D Build",
-      "ideas": [
-        "How a bouquet is built",
-        "Why florists cut stems at an angle",
-        "What flower food does in the vase",
-        "Why cut flowers droop",
-        "How a wedding bouquet is planned",
-        "Why tulips keep growing in a vase"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/florists",
-      "guide": "https://viewgum.com/guides/florist-video-ideas"
-    },
-    {
-      "kind": "furniture-stores",
-      "business": "a furniture store",
-      "who": "furniture stores",
-      "group": "shops",
-      "format": "3D Explainer",
-      "ideas": [
-        "Solid wood or veneer: how the two are built",
-        "How dovetail joints lock a wooden drawer together",
-        "Why solid wood tables expand and shrink with seasons",
-        "How lacquer, oil and polyurethane finishes differ",
-        "How a recliner mechanism lifts the footrest",
-        "How corner blocks keep a dining chair from wobbling"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/furniture-stores",
-      "guide": null
-    },
-    {
-      "kind": "jewelers",
-      "business": "a jewelry store",
-      "who": "jewelers",
-      "group": "shops",
-      "format": "3D Explainer",
-      "ideas": [
-        "Prong or bezel setting: how each holds a stone",
-        "How a jeweler resizes a ring up or down",
-        "Why prongs on a ring wear down over time",
-        "Why gemstone carat measures weight, not size",
-        "Why sterling silver tarnishes in everyday air",
-        "Why your ring feels tighter in warm weather"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/jewelers",
-      "guide": null
-    },
-    {
-      "kind": "pet-stores",
-      "business": "a pet store",
-      "who": "pet stores",
-      "group": "shops",
-      "format": "3D Explainer",
-      "ideas": [
-        "What water tests show while a new fish tank cycles",
-        "How clumping, silica and paper cat litters work",
-        "How to measure a dog for the right crate size",
-        "Why cats scratch sisal rope, carpet and cardboard",
-        "How puzzle toys and snuffle mats keep pets busy",
-        "What an aquarium air stone does for tank water"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/pet-stores",
-      "guide": null
-    },
-    {
-      "kind": "auto-detailing",
-      "business": "an auto detailing shop",
-      "who": "auto detailers",
-      "group": "auto",
-      "format": "3D Explainer",
-      "ideas": [
-        "What a clay bar removes from paint",
-        "How paint correction removes swirl marks",
-        "What a ceramic coating does",
-        "Why a car is washed with two buckets",
-        "Why headlights turn yellow",
-        "Why water spots etch into paint"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/auto-detailing",
-      "guide": null
     },
     {
       "kind": "auto-repair",
@@ -1085,42 +437,6 @@
       "guide": "https://viewgum.com/guides/auto-repair-video-ideas-by-season"
     },
     {
-      "kind": "body-shops",
-      "business": "a body shop",
-      "who": "body shops",
-      "group": "auto",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a body shop matches your car's paint color",
-        "Why painters blend new paint into the next panel",
-        "What happens inside a heated automotive paint booth",
-        "How metallic car paint sparkles from different angles",
-        "Why aluminum car panels are repaired differently",
-        "What panel gaps tell a body tech about alignment"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/body-shops",
-      "guide": null
-    },
-    {
-      "kind": "barbers",
-      "business": "a barbershop",
-      "who": "barbers",
-      "group": "beauty",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a fade is blended from skin to length",
-        "Why a straight razor needs a leather strop",
-        "Why a hot towel comes before a shave",
-        "What beard oil does for the skin under a beard",
-        "How often a haircut needs a touch-up",
-        "What the number on a clipper guard means"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/barbers",
-      "guide": null
-    },
-    {
       "kind": "hair-salons",
       "business": "a hair salon",
       "who": "hair salons",
@@ -1137,78 +453,6 @@
       "adRules": 0,
       "page": "https://viewgum.com/for/hair-salons",
       "guide": "https://viewgum.com/guides/hair-salon-reels-ideas-and-music"
-    },
-    {
-      "kind": "lash-studios",
-      "business": "a lash studio",
-      "who": "lash studios",
-      "group": "beauty",
-      "format": "3D Explainer",
-      "ideas": [
-        "How lash extensions are applied one by one",
-        "Classic, hybrid or volume lashes: how they differ",
-        "Why lash extensions need a fill every few weeks",
-        "Why oil-based products break down lash glue",
-        "How a lash lift differs from extensions",
-        "Why a patch test comes before lash glue"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/lash-studios",
-      "guide": null
-    },
-    {
-      "kind": "nail-salons",
-      "business": "a nail salon",
-      "who": "nail salons",
-      "group": "beauty",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a gel manicure hardens under the lamp",
-        "Acrylic, gel or dip: how the three differ",
-        "Why cuticles are pushed back, not cut deep",
-        "Why nail polish chips at the tips",
-        "How a nail grows from the base",
-        "Why a salon keeps the air moving"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/nail-salons",
-      "guide": null
-    },
-    {
-      "kind": "spas",
-      "business": "a day spa",
-      "who": "day spas",
-      "group": "beauty",
-      "format": "Explainer",
-      "ideas": [
-        "What happens at your first massage",
-        "Swedish or deep tissue: how the two differ",
-        "How a facial is done, step by step",
-        "Why a spa asks health questions before a massage",
-        "How hot stones are used in a massage",
-        "How a couples massage room is set up"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/spas",
-      "guide": null
-    },
-    {
-      "kind": "tattoo-shops",
-      "business": "a tattoo shop",
-      "who": "tattoo shops",
-      "group": "beauty",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a tattoo needle puts ink into the skin",
-        "Why a new tattoo needs aftercare",
-        "How a stencil guides a tattoo",
-        "Why fine lines can blur over time",
-        "Why tattoo needles are used once",
-        "How a cover-up tattoo is planned"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/tattoo-shops",
-      "guide": null
     },
     {
       "kind": "daycares",
@@ -1229,78 +473,6 @@
       "guide": "https://viewgum.com/guides/daycare-posts-for-parents"
     },
     {
-      "kind": "music-schools",
-      "business": "a music school",
-      "who": "music schools",
-      "group": "learning",
-      "format": "Explainer",
-      "ideas": [
-        "Major or minor chord: what one note changes",
-        "What the lines and spaces on a music staff show",
-        "How a metronome keeps a musician in steady time",
-        "How guitar frets change the pitch of a string",
-        "How a guitar capo shifts a song to a new key",
-        "How a piano's sustain pedal lets notes ring on"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/music-schools",
-      "guide": null
-    },
-    {
-      "kind": "tutors",
-      "business": "a tutoring business",
-      "who": "tutors",
-      "group": "learning",
-      "format": "Explainer",
-      "ideas": [
-        "How spaced practice helps you remember",
-        "Why practice tests beat rereading notes",
-        "How a tutor finds where a student is stuck",
-        "How a test prep plan is built back from the test date",
-        "Why showing your work matters in math",
-        "How to take notes that are useful later"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/tutors",
-      "guide": null
-    },
-    {
-      "kind": "djs",
-      "business": "a DJ business",
-      "who": "DJs",
-      "group": "events",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a DJ beatmatches two songs into one transition",
-        "What a crossfader and channel faders each control",
-        "How a three-band EQ swaps the bass between two tracks",
-        "How a DJ uses tempo to build energy across a set",
-        "Why a microphone squeals with audio feedback",
-        "Why outdoor events need different speaker placement"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/djs",
-      "guide": null
-    },
-    {
-      "kind": "event-planners",
-      "business": "an event planner",
-      "who": "event planners",
-      "group": "events",
-      "format": "Flat world",
-      "ideas": [
-        "How an event planner builds a timeline back from the date",
-        "Why vendors are booked in a set order",
-        "How a backup plan covers bad weather at an event",
-        "What a run of show is and who follows it",
-        "Why caterers need a final headcount",
-        "What a site visit before an event checks"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/event-planners",
-      "guide": "https://viewgum.com/guides/event-planner-video-ideas"
-    },
-    {
       "kind": "inns-and-hotels",
       "business": "an inn or a hotel",
       "who": "inns and hotels",
@@ -1317,42 +489,6 @@
       "adRules": 0,
       "page": "https://viewgum.com/for/inns-and-hotels",
       "guide": "https://viewgum.com/guides/hotel-and-inn-video-ideas"
-    },
-    {
-      "kind": "photographers",
-      "business": "a photographer",
-      "who": "photographers",
-      "group": "events",
-      "format": "Explainer",
-      "ideas": [
-        "How a photographer uses light at golden hour",
-        "How a portrait session is planned",
-        "What editing does to a photo after the shoot",
-        "Who owns the copyright in a photo",
-        "Why a photographer scouts a location before a shoot",
-        "Why photographers shoot in raw"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/photographers",
-      "guide": "https://viewgum.com/guides/photographer-video-ideas"
-    },
-    {
-      "kind": "wedding-venues",
-      "business": "a wedding venue",
-      "who": "wedding venues",
-      "group": "events",
-      "format": "Flat world",
-      "ideas": [
-        "How a wedding day timeline is planned",
-        "How a rain plan works for an outdoor ceremony",
-        "How a room changes from ceremony to reception",
-        "Why a venue asks for a final guest count before the wedding",
-        "How a seating chart comes together",
-        "What a venue walkthrough before the wedding covers"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/wedding-venues",
-      "guide": "https://viewgum.com/guides/wedding-venue-video-ideas"
     },
     {
       "kind": "commercial-cleaning",
@@ -1389,132 +525,6 @@
       "adRules": 0,
       "page": "https://viewgum.com/for/it-services",
       "guide": "https://viewgum.com/guides/it-company-video-ideas"
-    },
-    {
-      "kind": "logistics",
-      "business": "a logistics company",
-      "who": "logistics companies",
-      "group": "business-services",
-      "format": "Explainer",
-      "ideas": [
-        "LTL or full truckload: how freight loads differ",
-        "What a bill of lading tracks on a freight shipment",
-        "Column or brick stacking: why pallet patterns matter",
-        "How cross-docking skips long warehouse storage",
-        "What a liftgate does when a delivery site has no dock",
-        "Why stretch wrap holds stacked boxes tight in transit"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/logistics",
-      "guide": null
-    },
-    {
-      "kind": "manufacturers",
-      "business": "a manufacturing company",
-      "who": "manufacturers",
-      "group": "business-services",
-      "format": "3D Explainer",
-      "ideas": [
-        "How injection molding shapes a plastic part",
-        "What a tolerance means on an engineering drawing",
-        "How a CNC mill carves a part from solid metal",
-        "MIG or TIG welding: how the two welds differ",
-        "How anodizing grows a hard oxide coat on aluminum",
-        "Why factories use jigs to guide identical drill holes"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/manufacturers",
-      "guide": null
-    },
-    {
-      "kind": "printing",
-      "business": "a print shop",
-      "who": "print shops",
-      "group": "business-services",
-      "format": "Explainer",
-      "ideas": [
-        "CMYK or RGB: why screen colors shift in print",
-        "What bleed and crop marks do on a print file",
-        "Vector or raster files: why logos turn blurry",
-        "How halftone dots blend four inks into full color",
-        "How die-cutting punches custom shapes out of stickers",
-        "How foil stamping presses shine onto a business card"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/printing",
-      "guide": null
-    },
-    {
-      "kind": "staffing",
-      "business": "a staffing agency",
-      "who": "staffing agencies",
-      "group": "business-services",
-      "format": "Explainer",
-      "ideas": [
-        "Temp, temp-to-hire or direct hire: how they differ",
-        "What happens during a first recruiter phone screen",
-        "How a skills assessment tests hands-on job readiness",
-        "Required or preferred skills: what a job post means",
-        "Why recruiters ask about shift and commute preferences",
-        "What happens between a job offer and your start day"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/staffing",
-      "guide": null
-    },
-    {
-      "kind": "dog-trainers",
-      "business": "a dog training business",
-      "who": "dog trainers",
-      "group": "pets",
-      "format": "Stickman",
-      "ideas": [
-        "How a training clicker marks the exact right moment",
-        "Why treat timing matters within seconds for a dog",
-        "How lure-and-reward teaches a dog to sit or lie down",
-        "What a release word tells a dog during a stay",
-        "How shaping breaks a new dog skill into tiny steps",
-        "How trainers add distance and duration to a stay"
-      ],
-      "adRules": 1,
-      "page": "https://viewgum.com/for/dog-trainers",
-      "guide": null
-    },
-    {
-      "kind": "pet-groomers",
-      "business": "a grooming salon",
-      "who": "pet groomers",
-      "group": "pets",
-      "format": "3D Explainer",
-      "ideas": [
-        "Why a double coat is brushed out, not shaved",
-        "How a groomer trims a dog's nails",
-        "Why matted fur is cut out, not brushed",
-        "How often a dog needs grooming by coat type",
-        "Why a dog is brushed before its bath",
-        "What a sanitary trim is"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/pet-groomers",
-      "guide": null
-    },
-    {
-      "kind": "veterinarians",
-      "business": "a veterinary clinic",
-      "who": "veterinarians",
-      "group": "pets",
-      "format": "3D Explainer",
-      "ideas": [
-        "How a dog's nose works",
-        "How heartworm spreads",
-        "Why cats hide pain",
-        "What a yearly pet checkup looks at",
-        "What a pet microchip does",
-        "Why dental care matters for pets"
-      ],
-      "adRules": 0,
-      "page": "https://viewgum.com/for/veterinarians",
-      "guide": "https://viewgum.com/guides/veterinary-clinic-video-ideas"
     }
   ]
 }

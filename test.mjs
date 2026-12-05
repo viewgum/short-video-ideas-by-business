@@ -59,7 +59,7 @@ test("the README's counts match the data", () => {
   const ideas = data.kinds.reduce((n, k) => n + k.ideas.length, 0);
   assert.ok(readme.includes(`${ideas} short video ideas for ${data.kinds.length} kinds`));
   assert.ok(readme.includes(`for ${data.kinds.filter((k) => k.adRules).length} kinds, the sourced ad and claim rules`));
-  for (const g of data.groups) {
+  for (const g of data.groups.filter((group) => data.kinds.some((k) => k.group === group.id))) {
     const kinds = data.kinds.filter((k) => k.group === g.id);
     assert.ok(readme.includes(`| [${g.label}](ideas/${g.id}.md) | ${kinds.length} | ${kinds.reduce((n, k) => n + k.ideas.length, 0)} |`), g.id);
   }
