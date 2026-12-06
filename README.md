@@ -60,6 +60,14 @@ Read on 2026-12-04 from ViewGum's pages for businesses (https://viewgum.com/for)
 appears word for word on its kind's page. `node scripts/build.mjs` rebuilds this README, the CSV and the group files from
 `data/kinds.json`, and `npm test` checks the data.
 
+## More
+
+- Fill-in 30-second scripts for twelve kinds of local business, with a checker:
+  [viewgum/small-business-video-scripts](https://github.com/viewgum/small-business-video-scripts), from the guide
+  [short video scripts by type of business](https://viewgum.com/guides/short-video-scripts-by-type-of-business).
+- Video plans and sourced ad rules by industry: [viewgum/business-video-skills](https://github.com/viewgum/business-video-skills).
+- Tools, guides and research for small business video: [viewgum/awesome-small-business-video](https://github.com/viewgum/awesome-small-business-video).
+
 ## License
 
 [CC BY 4.0](LICENSE). Credit "ViewGum" with a link to this repository.
